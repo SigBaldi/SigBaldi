@@ -1,5 +1,4 @@
 <h1 align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=32&pause=800&color=0099FF&center=true&vCenter=true&width=700&lines=Hi+%F0%9F%91%8B+I'm+Daniele%21;Manager,;Software+Development+%26+Engineering;Frontend;Full-Stack;Builder+of+Useful+Things;Always+Learning%2C+Always+Shipping" alt="Typing SVG" />
   <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=32&pause=800&color=0099FF&center=true&vCenter=true&width=700&lines=Hi+%F0%9F%91%8B+I%27m+Daniele%21;Engineering+Manager;Web+Developer;" alt="Typing animation: Hi, I'm Daniele; Engineering Manager; Web Developer;" />
 </h1>
 <pre>
